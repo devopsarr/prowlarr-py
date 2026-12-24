@@ -61,6 +61,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "ApiInfoResource",
     "AppProfileResource",
     "ApplicationBulkResource",
@@ -178,6 +185,13 @@ from prowlarr.exceptions import ApiValueError as ApiValueError
 from prowlarr.exceptions import ApiKeyError as ApiKeyError
 from prowlarr.exceptions import ApiAttributeError as ApiAttributeError
 from prowlarr.exceptions import ApiException as ApiException
+from prowlarr.exceptions import BadRequestException as BadRequestException
+from prowlarr.exceptions import NotFoundException as NotFoundException
+from prowlarr.exceptions import UnauthorizedException as UnauthorizedException
+from prowlarr.exceptions import ForbiddenException as ForbiddenException
+from prowlarr.exceptions import ServiceException as ServiceException
+from prowlarr.exceptions import ConflictException as ConflictException
+from prowlarr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from prowlarr.models.api_info_resource import ApiInfoResource as ApiInfoResource
